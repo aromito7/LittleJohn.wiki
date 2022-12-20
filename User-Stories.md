@@ -1,4 +1,3 @@
-# Portfolio Stories
 ## Create Portfolio Item:
 - As a logged in user, I want to be able to purchase a stock that I do not own.
     - When I'm on the "/stocks/:stock" page:
