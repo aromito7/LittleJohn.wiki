@@ -1,5 +1,3 @@
-# LittleJohn
-
 Font Family:  Avenir, Goggle Fonts "Sen", "Sans-Serif"
 
 Buttons:
