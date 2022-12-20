@@ -10,7 +10,7 @@ On Hover: rgb(0, 180, 5)
 
 # Database Diagram:
 
-![Database Diagram](/images/db_schema.png)
+[[/images/db_schema.png]]
 
 # Wireframes:
 
