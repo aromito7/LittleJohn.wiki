@@ -8,4 +8,5 @@ Buttons:
 
 Stock Component
 -Normal: white
--Darkmode: rgb(30, 33, 36)
+-Dark Grey: rgb(30, 33, 36)
+-Light Grey: rgb(64, 73, 78)
